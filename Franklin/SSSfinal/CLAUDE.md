@@ -14,10 +14,7 @@ Owner is learning site internals — always show actual code changes, not just d
 | `assets/` | Images and static files (e.g. `LRCorniche.jpg` = header photo) |
 | `blog/` | Blog post markdown files |
 | `utils.jl` | Franklin utility functions (e.g. `blogposts` hfun) |
-| `publish_to_wp.jl` | Publishes new posts to WordPress as drafts |
 | `setup_publication.jl` | One-time setup: creates the Standard.site/Bluesky publication record |
-| `hooks/post-commit` | Git hook that calls `publish_to_wp.jl` on new blog `.md` files |
-| `setup_wp_hook.jl` | Run once to install the git hook on a new machine |
 
 ## Layout structure
 
@@ -40,7 +37,3 @@ Owner is learning site internals — always show actual code changes, not just d
 ```julia
 julia -e "using Franklin; serve()"
 ```
-
-## Windows gotcha
-
-The git hook now calls `julia` directly. If Julia isn't on the PATH in Git Bash on Windows, add its install directory to the system PATH.
