@@ -2,10 +2,10 @@
 <html lang="en">
   <head>
     <!-- HTML Meta Tags -->
-    <title>The New SSS Blog</title>
+    <title>alt.ssshupe</title>
     <meta name="description" content="" />
     <!-- Google / Search Engine Tags -->
-    <meta itemprop="name" content="The New SSS Blog" />
+    <meta itemprop="name" content="alt.ssshupe" />
     <meta
       itemprop="description"
       content="My new static site blog created with Franklin.jl and the Julia Programming Language"
@@ -49,11 +49,14 @@
   </head>
   <body>
     <header>
-      <a class="title" href="/"
-        ><center><h1>The New SSS Blog</h1></center></a
-      >
-      {{ insert navbar.html }}
+      <div class="topbar">
+        <a class="site-name" href="/">alt.ssshupe</a>
+      </div>
     </header>
+    <div class="pagenav">
+      {{ insert navbar.html }}
+    </div>
+    <div class="hero"></div>
     <main>
       <!-- Content appended here -->
     </main>

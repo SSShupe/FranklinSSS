@@ -53,53 +53,101 @@ a:hover {
   color: #7a2e0a;
 }
 
-/* === HEADER PHOTO BACKGROUND — remove this block to revert === */
+/* === HEADER === */
 header {
-  box-sizing: border-box;
-  background-image: url('/assets/LRCorniche.jpg');
-  background-size: cover;
-  background-position: center;
-  filter: contrast(1.15) saturate(1.15);
-  min-height: 300px;
-  padding: 2rem 1rem 1rem;
   width: 100vw;
-  margin-top: -20px;
-  margin-bottom: 1rem;
   margin-left: calc(50% - 50vw);
-  border-radius: 0;
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-end;
+  margin-top: -20px;
+  margin-bottom: 0;
 }
 
-header h1 {
-  color: white;
-  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
-  margin: 0 0 0.5rem;
-}
-
-header .title {
-  flex: 1;
+.topbar {
+  box-sizing: border-box;
+  background: #b34c1e;
+  width: 100%;
+  padding: 0 1.5rem;
+  height: 56px;
   display: flex;
   align-items: center;
   justify-content: center;
 }
 
-header .title {
+.site-name {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 700;
+  font-size: 1.35rem;
+  color: #ffffff;
   text-decoration: none;
   border: 0;
+  letter-spacing: 0.03em;
 }
 
-header nav a {
+.site-name:hover {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.pagenav {
+  display: flex;
+  align-items: center;
+  padding: 0.4rem 0;
+  margin-bottom: 0.75rem;
+  border-bottom: 2px solid #b34c1e;
+}
+
+.pagenav nav {
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.pagenav nav a {
+  color: #b34c1e;
+  font-family: 'Roboto', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-decoration: none;
+  padding: 0.25rem 0.6rem;
+  margin-right: 0;
+  border-radius: 3px;
+  transition: background 0.15s, color 0.15s;
+}
+
+.pagenav nav a:hover {
+  background: #b34c1e;
   color: #ffffff;
-  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
 }
 
-header nav .social-media a {
-  color: #ffffff;
+.pagenav .social-media {
+  float: none;
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin-left: auto;
 }
 
-/* === END HEADER PHOTO BACKGROUND === */
+.pagenav .social-media a {
+  color: #b34c1e;
+  font-size: 0.95rem;
+  margin-right: 0;
+  transition: opacity 0.15s;
+}
+
+.pagenav .social-media a:hover {
+  opacity: 0.65;
+  color: #b34c1e;
+}
+
+.hero {
+  background-image: url('/assets/LRCorniche.jpg');
+  background-size: cover;
+  background-position: center;
+  filter: contrast(1.1) saturate(1.1);
+  height: 350px;
+  max-width: 720px;
+  margin: 0 auto 1rem;
+  border-radius: 4px;
+}
+/* === END HEADER === */
 
 .title {
   text-decoration: none;
@@ -280,7 +328,7 @@ figcaption {
 }
 
 .post-card:hover {
-  box-shadow: inset 3px 0 0 #b34c1e;
+  box-shadow: none;
 }
 
 .post-card:first-child {

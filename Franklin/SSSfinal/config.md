@@ -3,7 +3,7 @@ Add here global page variables to use throughout your
 website.
 The website_* must be defined for the RSS to work
 -->
-@def website_title = "The New SSS Blog"
+@def website_title = "alt.ssshupe"
 @def website_url   = "https://alt.ssshupe.com"
 
 @def author = "Steve Shupe"
