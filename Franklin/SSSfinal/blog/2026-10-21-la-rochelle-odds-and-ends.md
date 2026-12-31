@@ -15,7 +15,7 @@ So here are some visual highlights from the beautiful days we've mostly had sinc
 
 Ride down the Canal de Marans: Pre-foot-break, a pretty ride along the canal leading inland from La Rochelle's old port:
 
-https://youtu.be/gBjReUMwcHI?si=kJzQt1iDGhZMVD0f
+\youtube{gBjReUMwcHI?si=kJzQt1iDGhZMVD0f}
 
 Pictures from a Sunday afternoon walk:
 
@@ -75,7 +75,7 @@ Pictures from the market on a cloudy day:
 
 A trip to Châtelaillon-Plage:
 
-![PXL_20261011_141347018.RAW-01.COVER2.](https://ssshupe.com/wp-content/uploads/2026/10/PXL_20261011_141347018.RAW-01.COVER7E2.jpg)
+![](https://ssshupe.com/wp-content/uploads/2026/10/PXL_20261011_141347018.RAW-01.COVER7E2.jpg)
 
 ![](https://ssshupe.com/wp-content/uploads/2026/10/Chatelaillon-Plage-5.jpg)
 
@@ -109,4 +109,4 @@ Some "art", and two nice selfies of me and Suzie:
 
 And clouds:
 
-https://youtu.be/t3O2DkePLEs?si=trsYI-y2of3hHDZZ
+\youtube{t3O2DkePLEs?si=trsYI-y2of3hHDZZ}
