@@ -35,5 +35,10 @@ Owner is learning site internals — always show actual code changes, not just d
 ## Dev server
 
 ```julia
-julia -e "using Franklin; serve()"
+cd Franklin/SSSfinal   # must be the folder containing Project.toml and config.md
+julia --project=. -e "using Franklin; serve()"
 ```
+
+`--project=.` pins the project's own environment (Franklin 0.10.97, NodeJS 2) instead of
+the global one. `serve()` uses the current directory as the site root, so running it from
+the repo root fails.
