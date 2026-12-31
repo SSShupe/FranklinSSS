@@ -184,6 +184,18 @@ img {
   max-width: 100%;
 }
 
+/* Centered YouTube embeds (see \youtube in config.md) */
+.youtube {
+  text-align: center;
+  margin: 1.5em 0;
+}
+
+.youtube iframe {
+  max-width: 100%;
+  aspect-ratio: 16 / 9;
+  height: auto;
+}
+
 code {
   padding: 2px 5px;
   background-color: #f2f2f2;

@@ -49,3 +49,8 @@ For instance:
 -->
 \newcommand{\R}{\mathbb R}
 \newcommand{\scal}[1]{\langle #1 \rangle}
+\newcommand{\youtube}[1]{
+~~~
+<div class="youtube"><iframe width="600" height="338" src="https://www.youtube.com/embed/!#1" title="YouTube video player" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+~~~
+}
