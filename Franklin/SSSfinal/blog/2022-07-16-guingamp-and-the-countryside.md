@@ -4,7 +4,7 @@ date = Date(2022, 07, 16)
 +++
 
 ~~~
-<h2>{{fill title}}</h2>
+<h1>{{fill title}}</h1>
 ~~~
 _Posted {{date}}_
 

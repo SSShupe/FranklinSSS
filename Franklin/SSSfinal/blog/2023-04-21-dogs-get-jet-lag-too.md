@@ -6,7 +6,7 @@ featured_image = "https://live.staticflickr.com/65535/52837796160_105e10f3d8_b.j
 
 
 ~~~
-<h2>{{fill title}}</h2>
+<h1>{{fill title}}</h1>
 ~~~
 _Posted {{date}}_
 

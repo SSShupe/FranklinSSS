@@ -6,7 +6,7 @@ featured_image = "/assets/OldStanfordHosp.jpg"
 
 +++
 ~~~
-<h2>Ready to Roll</h2>
+<h1>Ready to Roll</h1>
 ~~~
 _Posted {{date}}_
 

@@ -6,7 +6,7 @@ featured_image = "/assets/SSS-Suzie.jpg"
 
 +++
 ~~~
-<h2>{{fill title}}</h2>
+<h1>{{fill title}}</h1>
 ~~~
 
 _Posted {{date}}_

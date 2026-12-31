@@ -44,6 +44,30 @@ h2:not(.post-card-title)::after {
   margin-top: 0.25rem;
 }
 
+/* page title: smaller than the site name, larger than post titles.
+   The underline is a border so the text can be centred between the two
+   rules: the nav's 0.75rem bottom margin adds to the space above, so the
+   top padding is 0.75rem smaller than the bottom padding. */
+.container h1 {
+  font-size: 1.5rem;
+  line-height: 1.2;
+  text-align: center;
+  margin: 0;
+  padding: 0.35rem 0 1.1rem;
+  border-bottom: 2px solid #b34c1e;
+}
+
+/* breathing room under the title's rule... */
+.container h1 + * {
+  margin-top: 1.25rem;
+}
+
+/* ...except the post list, whose cards already pad themselves, so the first
+   card's title sits the same distance from its top rule as all the others */
+.container h1 + #blog-paginator {
+  margin-top: 0;
+}
+
 a {
   color: #b34c1e;
   transition: color 0.15s;
@@ -75,7 +99,7 @@ header {
 .site-name {
   font-family: 'Roboto', sans-serif;
   font-weight: 700;
-  font-size: 1.35rem;
+  font-size: 1.9rem;
   color: #ffffff;
   text-decoration: none;
   border: 0;
@@ -103,7 +127,7 @@ header {
 .pagenav nav a {
   color: #b34c1e;
   font-family: 'Roboto', sans-serif;
-  font-size: 0.9rem;
+  font-size: 1.1rem;
   font-weight: 500;
   text-decoration: none;
   padding: 0.25rem 0.6rem;
@@ -127,7 +151,7 @@ header {
 
 .pagenav .social-media a {
   color: #b34c1e;
-  font-size: 0.95rem;
+  font-size: 1.25rem;
   margin-right: 0;
   transition: opacity 0.15s;
 }
@@ -329,7 +353,7 @@ figcaption {
 
 /* post cards (blog index) */
 .post-cards {
-  margin: 1.5rem 0;
+  margin: 0 0 1.5rem;
 }
 
 .post-card {
@@ -343,8 +367,9 @@ figcaption {
   box-shadow: none;
 }
 
+/* the page title's underline already draws the top rule */
 .post-card:first-child {
-  border-top: 2px solid #b34c1e;
+  border-top: none;
 }
 
 .post-card-image-link {
@@ -361,9 +386,11 @@ figcaption {
 }
 
 .post-card-title {
+  text-align: center;
   font-size: 1.25rem;
   line-height: 1.35;
-  margin: 0 0 0.35rem;
+  /* -1rem left cancels the card's padding so the title centres on the page */
+  margin: 0 0 0.35rem -1rem;
 }
 
 .post-card-title a {
@@ -418,6 +445,38 @@ figcaption {
 
 .pagination-older {
   margin-left: auto;
+}
+
+/* Fiction page: centered list of links */
+.fiction-links {
+  text-align: center;
+}
+
+.fiction-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+/* narrow screens: tighten the menu so the social icons stay on one row */
+@media (max-width: 480px) {
+  .pagenav nav a {
+    font-size: 1rem;
+    padding: 0.25rem 0.4rem;
+  }
+
+  .pagenav .social-media {
+    gap: 0.5rem;
+  }
+
+  .pagenav .social-media a {
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 380px) {
+  .pagenav nav a {
+    padding: 0.25rem 0.2rem;
+  }
 }
 
 @media (prefers-color-scheme: dark) {

@@ -1,7 +1,7 @@
 @def title="Touched - Chapter Two"
 
 ~~~
-<h2>{{title}}</h2>
+<h1>{{title}}</h1>
 <p>Draft of September 3, 2026</p>
 ~~~
 

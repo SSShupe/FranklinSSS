@@ -5,7 +5,7 @@ date = Date(2026, 05, 13)
 
 +++
 ~~~
-<h2>{{fill title}}</h2>
+<h1>{{fill title}}</h1>
 ~~~
 
 _Posted {{date}}_

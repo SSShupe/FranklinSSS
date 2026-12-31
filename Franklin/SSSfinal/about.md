@@ -1,7 +1,7 @@
 @def title="About"
 
 ~~~
-<h2>Greetings All!</h2>
+<h1>Greetings All!</h1>
 ~~~
 
 Welcome to my new blog, which I built with the Franklin.jl package and the Julia programming language. It should be quicker than the old WordPress-based site, and I learned a lot during the process of setting it up.
