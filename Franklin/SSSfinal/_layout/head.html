@@ -10,12 +10,7 @@
       itemprop="description"
       content="alt.ssshupe: A Little Bit about a Lot of Things"
     />
-    {{isnotempty featured_image}}
-    <meta itemprop="image" content="{{fill featured_image}}" />
-    {{end}}
-    {{isempty featured_image}}
-    <meta itemprop="image" content="/assets/LRCorniche.jpg" />
-    {{end}}
+    <meta itemprop="image" content="{{ogimage}}" />
 
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -40,12 +35,7 @@
     {{isempty description}}
     <meta property="og:description" content="A little bit about a lot of things" />
     {{end}}
-    {{isnotempty featured_image}}
-    <meta property="og:image" content="{{fill featured_image}}" />
-    {{end}}
-    {{isempty featured_image}}
-    <meta property="og:image" content="/assets/LRCorniche.jpg" />
-    {{end}}
+    <meta property="og:image" content="{{ogimage}}" />
   </head>
   <body>
     <header>

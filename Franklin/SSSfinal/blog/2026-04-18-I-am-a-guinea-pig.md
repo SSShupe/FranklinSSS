@@ -8,6 +8,7 @@ featured_image = "/assets/StanfordHosp.jpg"
 ~~~
 <h1>{{fill title}}</h1>
 ~~~
+
 _Posted {{date}}_
 
 {{featuredimage}}

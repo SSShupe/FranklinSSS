@@ -10,6 +10,7 @@ featured_image = "/assets/SSS-Joes-Place-Shirt.jpg"
 ~~~
 <h1>{{fill title}}</h1>
 ~~~
+
 _Posted {{date}}_
 
 {{featuredimage}}

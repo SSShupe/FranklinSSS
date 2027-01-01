@@ -183,6 +183,17 @@ function lx_imgcap(lxc, _)
     return """<figure><img src="$url" alt="$caption"><figcaption><em>$caption</em></figcaption></figure>"""
 end
 
+# Absolute URL for the social-share image (og:image / itemprop=image).
+# Open Graph scrapers (Facebook, Bluesky, Threads, ...) need a full URL, so a
+# site-relative path like "/assets/x.jpg" gets website_url from config.md put
+# in front of it; full http(s) URLs pass through unchanged.
+# Pages without a featured_image fall back to the main site photo.
+function hfun_ogimage()
+    img = locvar(:featured_image)
+    (isnothing(img) || isempty(img)) && (img = "/assets/LRCorniche.jpg")
+    startswith(img, "/") ? rstrip(globvar(:website_url), '/') * img : img
+end
+
 function hfun_featuredimage()
     img_url = locvar(:featured_image)
     (isnothing(img_url) || isempty(img_url)) && return ""

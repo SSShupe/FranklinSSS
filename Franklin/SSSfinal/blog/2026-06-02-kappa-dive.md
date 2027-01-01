@@ -8,6 +8,7 @@ featured_image = "/assets/KappaLC.jpg"
 ~~~
 <h1>{{fill title}}</h1>
 ~~~
+
 _Posted {{date}}_
 
 Excellent news today: Yesterday, unbeknownst to me, one of the blood tests done was measurement of my Kappa light chain proteins, which is the primary marker used to measure the amount of myeloma cancer cells I have in my bone marrow. My particular type of myeloma doesn't put out as much of these proteins as normal, but nevertheless they can still be used to gauge the relative level of myeloma cells in my system.
@@ -22,4 +23,4 @@ Additional (and more certain) confirmation will come from the results of the bon
 
 La Rochelle, here we come!
 
-![](https://live.staticflickr.com/65535/54805628589_3f07ed1337_c.jpg)
+![](/assets/flickr/54805628589_3f07ed1337_c.jpg)

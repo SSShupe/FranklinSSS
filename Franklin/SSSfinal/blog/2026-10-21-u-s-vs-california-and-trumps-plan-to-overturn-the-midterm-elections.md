@@ -7,6 +7,7 @@ date = Date(2026, 10, 21)
 ~~~
 <h1>{{fill title}}</h1>
 ~~~
+
 _Posted {{date}}_
 
 Trump's Department of Justice [has sued California elections officials](https://www.nytimes.com/2026/10/15/us/politics/trump-administration-california-voter-rolls.html?unlocked_article_code=1.J1E.vJ5w.3if5752toHoP&smid=url-share), claiming that "over 20,000" registered voters in California are illegal aliens and ineligible to vote. The [suit](https://www.justice.gov/opa/media/1466286/dl?inline) seeks to enjoin California
@@ -56,7 +57,7 @@ _But prevailing legally in this case isn't Trump's goal_. The case is just one m
 
 The plan goes like this: Say Democrats retake the House by a slim margin. There are several ways that anti-democracy Republicans could try to stay in power. In all of these scenarios, bogus cases like _U.S. v. California_ will be trumpeted by Republicans and right-wing media to support their attempts to reverse the election results.
 
-On the face of it, any attempt by Republican house members to exclude newly-elected Democrats from the House should be precluded by the Supreme Court's decision in _Powell v. McCormack_ (1969). In that decision, the Court held that the House's power to exclude members from being seated reached _only_ to the "standing qualifications prescribed in the \[Article I, Section 2 of the\] Constitution," i.e., at least twenty-five years old, a U.S. citizen for seven years, and an inhabitant of the state in which elected. It does not allow the House to consider election issues which, as noted earlier, are the province of the states.
+On the face of it, any attempt by Republican house members to exclude newly-elected Democrats from the House should be precluded by the Supreme Court's decision in _Powell v. McCormack_ (1969). In that decision, the Court held that the House's power to exclude members from being seated reached _only_ to the "standing qualifications prescribed in the [Article I, Section 2 of the] Constitution," i.e., at least twenty-five years old, a U.S. citizen for seven years, and an inhabitant of the state in which elected. It does not allow the House to consider election issues which, as noted earlier, are the province of the states.
 
 However, given the Trump Supreme Court's willingness to overturn precedent and its recent penchant for issuing rulings favoring conservative political interests, it is well possible that this Court would refuse to follow the _Powell_ precedent, and allow the Republican majority in the existing House to refuse to seat newly-elected Democrats by using Trump's baseless "stolen election" theory.
 

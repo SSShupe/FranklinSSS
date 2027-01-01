@@ -7,6 +7,7 @@ date = Date(2026, 10, 15)
 ~~~
 <h1>{{fill title}}</h1>
 ~~~
+
 _Posted {{date}}_
 
 Sounds impressive, doesn't it? In fact this flowery language translates as "The special meeting of the Homeowners' Association for the Apollo building." Much less impressive in English. (Our building is called Apollo because it was built on the site of an old movie theater with that name.)

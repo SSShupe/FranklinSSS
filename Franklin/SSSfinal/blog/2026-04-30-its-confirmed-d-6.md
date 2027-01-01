@@ -6,6 +6,7 @@ date = Date(2026, 04, 30)
 ~~~
 <h1>{{fill title}}</h1>
 ~~~
+
 _Posted {{date}}_
 
 I got a call from Stanford yesterday confirming (finally) that I'm eligible for the Phase 1 trial. I always thought that I would be, but it wasn't a sure thing until the trial sponsor gave final approval.

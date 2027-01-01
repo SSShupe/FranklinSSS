@@ -1,13 +1,14 @@
 +++
 title = "Dogs get Jet-Lag Too"
 date = Date(2023, 04, 21)
-featured_image = "https://live.staticflickr.com/65535/52837796160_105e10f3d8_b.jpg"
+featured_image = "/assets/flickr/52837796160_105e10f3d8_b.jpg"
 +++
 
 
 ~~~
 <h1>{{fill title}}</h1>
 ~~~
+
 _Posted {{date}}_
 
 {{featuredimage}}

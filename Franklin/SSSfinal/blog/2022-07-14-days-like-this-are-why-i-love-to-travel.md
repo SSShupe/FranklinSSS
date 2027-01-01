@@ -6,6 +6,7 @@ date = Date(2022, 07, 14)
 ~~~
 <h1>{{fill title}}</h1>
 ~~~
+
 _Posted {{date}}_
 
 We got up this morning not knowing what we would be doing during the day. After some research and back and forth, we decided to drive to something called [Le Sillon de Talbert](https://www.reserves-naturelles.org/sillon-de-talbert), a 2-mile long, 100-yard wide spit of sand, gravel, and pebbles extending into the English Channel.
@@ -31,11 +32,11 @@ Although the view to the west wasn't horrible:
 
 On a 3-0 vote, we decided to go elsewhere. I did a quick search for other scenic spots and found a viewpoint marked on our hard-copy map just 4 miles away, the [Phare (Lighthouse) de Bodic](https://www.cotesdarmor.com/fr/fiche/patrimoine-culturel/phare-de-bodic-lezardrieux_TFOPCUBRE022V538H41/). Supposedly (according to the map, or my misreading of it) it had a nice view over the River Trieux. So off we went. After a few missed turns on one-lane roads (the Google Maps Direction Lady doesn't know the Cote de Armor very well), we arrived at the lighthouse, only to find something unlike any lighthouse I'd ever seen.
 
-![](https://live.staticflickr.com/65535/52216442920_a1273f1330_c_d.jpg)
+![](/assets/flickr/52216442920_a1273f1330_c_d.jpg)
 
 Not only did this look nothing like a lighthouse (where's the rotating light?), it was also located at least 500 feet from the river. This sign helped explain a bit.
 
-![](https://live.staticflickr.com/65535/52215964911_0df55cee02_c_d.jpg)
+![](/assets/flickr/52215964911_0df55cee02_c_d.jpg)
 
 Built in 1869, destroyed by the Germans in 1944, then rebuilt in 1967, the structure is 23 meters high and 55 meters above sea level. Equipped with a 23 watt (!) LED, it can be seen for 21 nautical miles, and is intended to be used with another lighthouse to orient boats entering the River Trieux. So, functional after all, but still bizarre.
 
@@ -47,7 +48,7 @@ I looked at the map again and saw that there was a road that would take us even 
 
 It also afforded a view of oyster trays taking advantage of the tidal nature of the estuary.
 
-![](https://live.staticflickr.com/65535/52216450205_1c168722b1_c_d.jpg)
+![](/assets/flickr/52216450205_1c168722b1_c_d.jpg)
 
 So pretty much the day had been a bust. We'd abandoned our main destination, traded it for a bizarre lighthouse, and had only a nice view of the river to show for a lot of driving and time. Worse, we had all been getting hungry (it was approaching two in the afternoon), and because it was a national holiday (14 juillet, or Bastille Day, the French equivalent to the 4th of July), we were worried about finding restaurants that were open. We'd looked on the phone and almost everyplace was closed or would be closed before we could get there.
 
@@ -59,4 +60,4 @@ That's why I love to travel.
 
 Finally, I had to post this picture of Suzie, not only in appreciation of her driving all day, but because it's so cute.
 
-![](https://live.staticflickr.com/65535/52215977208_5663e668af_c_d.jpg)
+![](/assets/flickr/52215977208_5663e668af_c_d.jpg)

@@ -6,6 +6,7 @@ date = Date(2022, 07, 16)
 ~~~
 <h1>{{fill title}}</h1>
 ~~~
+
 _Posted {{date}}_
 
 I drove Suzie and her Dad to Guingamp this morning so they could catch a train to go to Paris. Her Dad is returning on Tuesday and they wanted to spend a few days in Paris before he left. Bad timing, though; it's supposed to be over 90 degrees in Paris tomorrow and over 100 degrees both Monday and Tuesday, and the Airbnb they rented doesn't have air conditioning (which is common). I hope they take care to stay hydrated and that they seek out cool spots.
@@ -59,7 +60,7 @@ The Trieux River runs through the middle of Guingamp. They have developed a seri
 
 You may remember the River Trieux from a post a few days back, when we found a lookout over the point where it enters the sea. From the picture below, you'd think it was a cousin to the Mississippi, but alas, it's just a little pipsqueak, its large size below due to tides.
 
-![](https://live.staticflickr.com/65535/52216426045_961bf2e18c_k_d.jpg)
+![](/assets/flickr/52216426045_961bf2e18c_k_d.jpg)
 
 The Trieux Buffed Up by the Tide
 
@@ -82,7 +83,7 @@ The church is supposed to be quite interesting on the inside, but when I finally
 
 By this time I was getting hungry. I walked back up the same street I'd come down, and found a boulangerie that served an excellent tuna sandwich (on a fresh, home-baked baguette) for 4 euros. With a Diet Coke that made lunch 5,60 euros. After lunch, I walked to the Hotel de Ville (city hall).
 
-![](https://live.staticflickr.com/65535/52220416864_d9edd56df9_k_d.jpg)
+![](/assets/flickr/52220416864_d9edd56df9_k_d.jpg)
 
 View on my way to the Hotel de Ville
 
@@ -96,11 +97,11 @@ I was ready to hit the road after this, and rather than targeting something reco
 
 This was an excellent decision. I grew up in the Midwest, with farmland all around, and the countryside here in Brittany reminds me of that (although Brittany is more forested in general). The main crops are corn and wheat, with field after field of both planted along the way. I wanted to get a good corn picture, which wasn't easy because the roads I was on were narrow and didn't have any turnoffs. I eventually turned onto an even smaller road and found a turnoff right between two cornfields. The picture I took was OK (it's corn), but this guy didn't like me in his neighborhood, and kept barking like I was going to steal something.
 
-![](https://live.staticflickr.com/65535/52220438034_a617eeeb6c_c_d.jpg)
+![](/assets/flickr/52220438034_a617eeeb6c_c_d.jpg)
 
 It's OK Buddy, I'm not Going to Steal Your Corn!
 
-![](https://live.staticflickr.com/65535/52220436019_1e1a1d8166_k_d.jpg)
+![](/assets/flickr/52220436019_1e1a1d8166_k_d.jpg)
 
 Knee High by Quatorze Juillet
 
@@ -132,17 +133,17 @@ At the bottom of the valley, right next to the river, was a small picnic area. A
 
 It was time to hit the final stretch, but one last set of interesting photo targets awaited me in the very small village of Quemper-Guézennec. First, this:
 
-![](https://live.staticflickr.com/65535/52219165772_0dd1b3a311_k_d.jpg)
+![](/assets/flickr/52219165772_0dd1b3a311_k_d.jpg)
 
 Didn't Expect this in Such a Small Village -- Eglise Saint Pierre
 
 Then this (almost every village has a WWI memorial, but this was is very unusual):
 
-![](https://live.staticflickr.com/65535/52219170032_02407b3e4a_k_d.jpg)
+![](/assets/flickr/52219170032_02407b3e4a_k_d.jpg)
 
 Then it was back to Paimpol, just follow the D15!
 
-![](https://live.staticflickr.com/65535/52220442194_0bcf30b31a_k_d.jpg)
+![](/assets/flickr/52220442194_0bcf30b31a_k_d.jpg)
 
 And that was my afternoon in Brittany without Suzie.
 

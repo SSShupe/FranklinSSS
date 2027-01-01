@@ -7,6 +7,7 @@ date = Date(2026, 10, 21)
 ~~~
 <h1>{{fill title}}</h1>
 ~~~
+
 _Posted {{date}}_
 
 It occurs to me that I've posted lots of material about our trip on Facebook, but not enough material for the loyal readers and subscribers to this blog.

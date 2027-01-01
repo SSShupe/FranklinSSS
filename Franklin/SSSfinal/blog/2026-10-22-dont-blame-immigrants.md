@@ -7,6 +7,7 @@ date = Date(2026, 10, 22)
 ~~~
 <h1>{{fill title}}</h1>
 ~~~
+
 _Posted {{date}}_
 
 Trump and the right-wing MAGA media sphere are spreading the lie that the recent civil unrest in France was caused by immigrants.

@@ -8,6 +8,7 @@ featured_image = "/assets/PAapt.jpeg"
 ~~~
 <h1>{{fill title}}</h1>
 ~~~
+
 _Posted {{date}}_
 
 In the home stretch now. If all goes well -- and I have no reason to think that it won't -- we'll be back in our own home in Kensington on Friday. Only two more appointments left at Stanford: labs and a bone marrow biopsy today, and an appointment with the Stanford doctor on Thursday. 

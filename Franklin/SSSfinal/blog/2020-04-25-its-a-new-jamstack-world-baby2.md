@@ -8,6 +8,7 @@ date = Date(2020, 4, 25)
 ~~~
 <h1>{{fill title}}</h1>
 ~~~
+
 _Posted {{date}}_
 
 *tl;dr – I created a new faster website for the SSS Blog more-or-less on my own. This post talks about why and how. Those not interested in a 10,000-foot overview of the web development world should skip this and wait for the next post.*
@@ -36,11 +37,11 @@ One negative change you’ll note has to do with comments. WordPress had its own
 
 Other than the change in form, you’ll continue to see the same kind of content as on the existing SSS Blog. And pictures, of course, like these:
 
-![Suzie and our New Dog](https://live.staticflickr.com/65535/49713584357_3b4f0086a8_c_d.jpg%22)
+![Suzie and our New Dog](/assets/flickr/49713584357_3b4f0086a8_c_d.jpg)
 
 Suzie and our New Dog
 
-![San Francisco Skyline and Berkeley Pier from the Marina](https://live.staticflickr.com/65535/50013872208_84608a5b3c_k_d.jpg)
+![San Francisco Skyline and Berkeley Pier from the Marina](/assets/flickr/50013872208_84608a5b3c_k_d.jpg)
 
 SF Skyline from Treasure Island
 

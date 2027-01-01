@@ -7,6 +7,7 @@ date = Date(2026, 10, 15)
 ~~~
 <h1>{{fill title}}</h1>
 ~~~
+
 _Posted {{date}}_
 
 Trump recently announced a "deal" with Putin's Russia, under which the U.S. will ignore its own law imposing sanctions against Russia for invading Ukraine and purchase specified amounts of Russian diesel fuel.
