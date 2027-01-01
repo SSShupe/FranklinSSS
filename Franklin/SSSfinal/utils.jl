@@ -90,7 +90,10 @@ function showPage() {
     if (target) target.style.display = 'block';
 }
 
-// Intercept pagination clicks so the browser doesn't jump to the anchor.
+/* Intercept pagination clicks so the browser doesn't jump to the anchor.
+   NOTE: keep block comments in this script, never double-slash ones.
+   optimize() minifies the script onto one line, and a double-slash comment
+   would swallow all of the code after it. */
 document.querySelectorAll('#blog-paginator .pagination-link').forEach(function (a) {
     a.addEventListener('click', function (e) {
     e.preventDefault();
